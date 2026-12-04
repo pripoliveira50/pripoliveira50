@@ -19,7 +19,7 @@
 
 I build mobile apps with React Native and Swift, with a focus on architecture that scales, apps that start fast, and code the next person can read. Before software I studied interior design, and I still think about apps the way I'd think about a room: how it feels to move through it, not only how it looks.
 
-- **Ask me about:** React Native, Expo, iOS (Swift/SwiftUI), Firebase, Clean Architecture, Zustand, Jest, Sentry, AI-assisted development with Claude Code, and making an app twice as fast.
+- **Ask me about:** React Native, Expo, iOS (Swift/SwiftUI), Firebase, Clean Architecture, Zustand, Jest, Sentry, Grafana, Datadog, AI-assisted development with Claude Code, and making an app twice as fast.
 - **Learning now:** Kotlin, Objective-C and mobile security.
 - **Fun fact:** I debug faster with lo-fi playing and strong coffee nearby.
 
@@ -66,7 +66,7 @@ I use AI as part of how I build, with the same care I give to code: clear rules,
 <table>
   <tr><td><strong>Mobile</strong></td><td><img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" /> <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" /> <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></td></tr>
   <tr><td><strong>Architecture &amp; state</strong></td><td><img src="https://img.shields.io/badge/Clean%20Architecture-5B5B5B?style=flat-square" alt="Clean Architecture" /> <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand" /></td></tr>
-  <tr><td><strong>Quality</strong></td><td><img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" /> <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" alt="Sentry" /></td></tr>
+  <tr><td><strong>Quality</strong></td><td><img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" /> <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" alt="Sentry" /> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" /> <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" alt="Datadog" /></td></tr>
   <tr><td><strong>Backend &amp; services</strong></td><td><img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" /></td></tr>
   <tr><td><strong>AI</strong></td><td><img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" /> <img src="https://img.shields.io/badge/Agents-D97757?style=flat-square" alt="Agents" /> <img src="https://img.shields.io/badge/Skills-D97757?style=flat-square" alt="Skills" /> <img src="https://img.shields.io/badge/Hooks-D97757?style=flat-square" alt="Hooks" /> <img src="https://img.shields.io/badge/Plugins-D97757?style=flat-square" alt="Plugins" /></td></tr>
 </table>
