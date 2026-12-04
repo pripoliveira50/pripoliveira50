@@ -19,7 +19,7 @@
 
 I build mobile apps with React Native and Swift, with a focus on architecture that scales, apps that start fast, and code the next person can read. Before software I studied interior design, and I still think about apps the way I'd think about a room: how it feels to move through it, not only how it looks.
 
-- **Ask me about:** React Native, Expo, iOS (Swift/SwiftUI), Firebase, Clean Architecture, Zustand, Jest, Sentry, and making an app twice as fast.
+- **Ask me about:** React Native, Expo, iOS (Swift/SwiftUI), Firebase, Clean Architecture, Zustand, Jest, Sentry, AI-assisted development with Claude Code, and making an app twice as fast.
 - **Learning now:** Kotlin, Objective-C and mobile security.
 - **Fun fact:** I debug faster with lo-fi playing and strong coffee nearby.
 
@@ -45,6 +45,14 @@ The mascot is a firefly (*vaga-lume* in Portuguese, with "lume" hiding inside it
   <a href="https://github.com/Devlumen-labs"><strong>GitHub organization</strong></a>
 </p>
 
+## AI in my work
+
+I use AI as part of how I build, with the same care I give to code: clear rules, small specialized pieces and checks that run on their own.
+
+- **AI-assisted engineering for my team.** I design and maintain our Claude Code setup for mobile development: specialized agents for each layer of the app, reusable skills for review, testing and bug triage, and hooks that enforce quality gates automatically. Scripts detect, the model decides.
+- **Norma**, a product of mine in progress: an AI furniture designer that reads a room brief and returns a custom project ready for the cutting service, following Brazilian ABNT standards and ergonomics. Every decision shows up with the rule behind it.
+- **Brand and design with AI.** The Devlumen identity (logo, the firefly, animations, design system and website) was built with my own brand-design workflow for Claude, with me making the calls.
+
 ## Open source
 
 | Project | What it is |
@@ -59,3 +67,4 @@ The mascot is a firefly (*vaga-lume* in Portuguese, with "lume" hiding inside it
 - **Architecture & state:** Clean Architecture, Zustand
 - **Quality:** Jest, Sentry
 - **Backend & services:** Firebase
+- **AI:** Claude Code (agents, skills, hooks)
