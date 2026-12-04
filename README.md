@@ -6,11 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/pripoliveira50">LinkedIn</a> ·
-  <a href="https://dev.to/pripoliveira50">dev.to</a> ·
-  <a href="https://medium.com/@pripoliveira50">Medium</a> ·
-  <a href="https://linktr.ee/pripoliveira50">Linktree</a> ·
-  <a href="mailto:priscilapoliveira50@gmail.com">Email</a>
+  <a href="https://linkedin.com/in/pripoliveira50"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://dev.to/pripoliveira50"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to" /></a>
+  <a href="https://medium.com/@pripoliveira50"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://linktr.ee/pripoliveira50"><img src="https://img.shields.io/badge/Linktree-1E2330?style=for-the-badge&logo=linktree&logoColor=43E55E" alt="Linktree" /></a>
+  <a href="mailto:priscilapoliveira50@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -49,9 +49,9 @@ The mascot is a firefly (*vaga-lume* in Portuguese, with "lume" hiding inside it
 
 I use AI as part of how I build, with the same care I give to code: clear rules, small specialized pieces and checks that run on their own.
 
-- **AI-assisted engineering for my team.** I design and maintain our Claude Code setup for mobile development: specialized agents for each layer of the app, reusable skills for review, testing and bug triage, and hooks that enforce quality gates automatically. Scripts detect, the model decides.
+- **AI-assisted engineering for my team.** I design and maintain our Claude Code setup for mobile development: specialized agents for each layer of the app, reusable skills for review, testing and bug triage, hooks that enforce quality gates automatically, and plugins that package it all so it can be installed in one step. Scripts detect, the model decides.
 - **Norma**, a product of mine in progress: an AI furniture designer that reads a room brief and returns a custom project ready for the cutting service, following Brazilian ABNT standards and ergonomics. Every decision shows up with the rule behind it.
-- **Brand and design with AI.** The Devlumen identity (logo, the firefly, animations, design system and website) was built with my own brand-design workflow for Claude, with me making the calls.
+- **Brand and design with AI.** The Devlumen identity (logo, the firefly, animations, design system and website) was built with my own brand-design plugin for Claude, with me making the calls.
 
 ## Open source
 
@@ -63,8 +63,10 @@ I use AI as part of how I build, with the same care I give to code: clear rules,
 
 ## Stack
 
-- **Mobile:** React Native, Expo, Swift, SwiftUI
-- **Architecture & state:** Clean Architecture, Zustand
-- **Quality:** Jest, Sentry
-- **Backend & services:** Firebase
-- **AI:** Claude Code (agents, skills, hooks)
+<table>
+  <tr><td><strong>Mobile</strong></td><td><img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" /> <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" /> <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></td></tr>
+  <tr><td><strong>Architecture &amp; state</strong></td><td><img src="https://img.shields.io/badge/Clean%20Architecture-5B5B5B?style=flat-square" alt="Clean Architecture" /> <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand" /></td></tr>
+  <tr><td><strong>Quality</strong></td><td><img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" /> <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" alt="Sentry" /></td></tr>
+  <tr><td><strong>Backend &amp; services</strong></td><td><img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" /></td></tr>
+  <tr><td><strong>AI</strong></td><td><img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" /> <img src="https://img.shields.io/badge/Agents-D97757?style=flat-square" alt="Agents" /> <img src="https://img.shields.io/badge/Skills-D97757?style=flat-square" alt="Skills" /> <img src="https://img.shields.io/badge/Hooks-D97757?style=flat-square" alt="Hooks" /> <img src="https://img.shields.io/badge/Plugins-D97757?style=flat-square" alt="Plugins" /></td></tr>
+</table>
