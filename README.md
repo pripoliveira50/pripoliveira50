@@ -1,25 +1,61 @@
-<h1 align="center">Hi 👋, I'm Priscila Oliveira</h1>
-<h3 align="center">🚀 Senior Mobile Engineer | React Native & iOS Specialist | Architecting Scalable Digital Experiences</h3>
+<h1 align="center">Hi, I'm Priscila Oliveira 👋</h1>
 
-- 🌱 I’m currently learning **Swift, Objective-C, Kotlin, Security Mobile**
+<p align="center">
+  <strong>Senior Mobile Engineer · React Native & iOS</strong><br />
+  7+ years building apps people use every day. Currently at Nomad, based in São José dos Campos, Brazil.
+</p>
 
-- 📝 I regularly write articles on [Linktree]([https://dev.to/pripoliveira50](https://linktr.ee/pripoliveira50))
+<p align="center">
+  <a href="https://linkedin.com/in/pripoliveira50">LinkedIn</a> ·
+  <a href="https://dev.to/pripoliveira50">dev.to</a> ·
+  <a href="https://medium.com/@pripoliveira50">Medium</a> ·
+  <a href="https://linktr.ee/pripoliveira50">Linktree</a> ·
+  <a href="mailto:priscilapoliveira50@gmail.com">Email</a>
+</p>
 
-- 💬 Ask me about **React Native, Expo, iOS (Swift), Firebase, Clean Architecture, Zustand, Jest, Sentry, or how to make your app 2x faster 🚀**
+---
 
-- 📫 How to reach me **priscilapoliveira50@gmail.com**
+## About me
 
-- ⚡ Fun fact **I debug faster when there’s lo-fi playing and strong coffee around ☕🎧**
-<div align="center">
-  <h3 align="center">Connect with me:</h3>
-  <br />
-  <p align="center">
-  <a href="https://dev.to/pripoliveira50" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="pripoliveira50" height="30" width="40" /></a>
-  <a href="https://linkedin.com/in/pripoliveira50" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pripoliveira50" height="30" width="40" /></a>
-  <a href="https://medium.com/@pripoliveira50" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@pripoliveira50" height="30" width="40" /></a>
-  </p>
-</div>
+I build mobile apps with React Native and Swift, with a focus on architecture that scales, apps that start fast, and code the next person can read. Before software I studied interior design, and I still think about apps the way I'd think about a room: how it feels to move through it, not only how it looks.
 
-<br />
+- **Ask me about:** React Native, Expo, iOS (Swift/SwiftUI), Firebase, Clean Architecture, Zustand, Jest, Sentry, and making an app twice as fast.
+- **Learning now:** Kotlin, Objective-C and mobile security.
+- **Fun fact:** I debug faster with lo-fi playing and strong coffee nearby.
 
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=pripoliveira50&show_icons=true&locale=en&layout=compact" alt="pripoliveira50" /></p>
+## Devlumen
+
+<p align="center">
+  <a href="https://github.com/Devlumen-labs">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v3-claro.png">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v3-escuro.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v3-claro.svg">
+      <img src="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v3-escuro.svg" alt="Devlumen: onde ideias ganham luz." width="100%" />
+    </picture>
+  </a>
+</p>
+
+**Devlumen** is my company, where my own products are built. The name joins *dev* (development) and *lumen* (Latin for light), and the tagline says what it's for: *"Onde ideias ganham luz"*, where ideas come to light. An idea starts small, almost in the dark, and lights up commit by commit until it becomes software.
+
+The mascot is a firefly (*vaga-lume* in Portuguese, with "lume" hiding inside it): a hand-drawn pink body with a pixel tail that lights up.
+
+<p>
+  <a href="https://devlumen-labs.github.io"><strong>Website</strong></a> ·
+  <a href="https://github.com/Devlumen-labs"><strong>GitHub organization</strong></a>
+</p>
+
+## Open source
+
+| Project | What it is |
+| --- | --- |
+| [pocSdkUnico](https://github.com/pripoliveira50/pocSdkUnico) | React Native bridge for the Unico SDK (biometric selfie and document capture), with Clean Architecture and step-by-step guides. |
+| [TikTik](https://github.com/pripoliveira50/TikTik) | iOS task app in SwiftUI: create, prioritize and track tasks with local storage. |
+| [tech-lore](https://github.com/pripoliveira50/tech-lore) | A community-driven archive of technical knowledge. |
+
+## Stack
+
+- **Mobile:** React Native, Expo, Swift, SwiftUI
+- **Architecture & state:** Clean Architecture, Zustand
+- **Quality:** Jest, Sentry
+- **Backend & services:** Firebase
